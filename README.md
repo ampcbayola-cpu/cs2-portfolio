@@ -28,6 +28,8 @@
 
 >[Programming Exercises 2](q2/Programming_Exercises2.py)
 
+>[Programming Exercises 3](q2/Programming_Exercises3.py)
+
 
 
 # thx for checking ( ◜‿◝ )♡
